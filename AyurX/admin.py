@@ -1,5 +1,11 @@
 from django.contrib import admin
-from .models import Patients
+from .models import (
+    Appointment,
+    Patients,
+    Hospital,
+    Receptionist,
+    Doctor
+)
 from django.contrib.auth.models import Group
 
 @admin.register(Patients)
@@ -30,7 +36,14 @@ class AdminPatients(admin.ModelAdmin):
         return obj.user_id.last_name
     get_lastName.short_description = 'Last Name'
 
+
     def get_password(self, obj):
         return obj.user_id.password
     get_password.short_description = 'Password'
+
+admin.site.register(Appointment)
+admin.site.register(Patients)
+admin.site.register(Hospital)
+admin.site.register(Receptionist)
+admin.site.register(Doctor)
 
