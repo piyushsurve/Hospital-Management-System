@@ -146,6 +146,18 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
+
+DJANGO_SUPERUSER_USERNAME = os.environ.get(
+    'DJANGO_SUPERUSER_USERNAME'
+)
+
+DJANGO_SUPERUSER_EMAIL = os.environ.get(
+    'DJANGO_SUPERUSER_EMAIL'
+)
+
+DJANGO_SUPERUSER_PASSWORD = os.environ.get(
+    'DJANGO_SUPERUSER_PASSWORD'
+)
 EMAIL_HOST_USER = 'ayurx00@gmail.com'
 EMAIL_HOST_PASSWORD = 'fvme sshm duct jxkc'   # Not Gmail password!
 
