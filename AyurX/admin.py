@@ -42,7 +42,7 @@ class AdminPatients(admin.ModelAdmin):
     get_password.short_description = 'Password'
 
 admin.site.register(Appointment)
-admin.site.register(Patients)
+
 admin.site.register(Hospital)
 admin.site.register(Receptionist)
 admin.site.register(Doctor)
